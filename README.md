@@ -51,12 +51,15 @@ Use any of the following pre-seeded accounts to test different system roles (Pas
 Role	Email Address	Password	Permissions
 
 Guest
+
 	guest@hotel.com	123456	Search rooms, book & pay, cancel reservations
 	
 Receptionist
+
 	reception@hotel.com	123456	Manage bookings and guest reservations
 	
 Manager
+
 	manager@hotel.com	123456	View revenue/occupancy reports, add/update rooms
 
 
