@@ -49,10 +49,13 @@ http://localhost:8080
 Use any of the following pre-seeded accounts to test different system roles (Password for all accounts: 123456):
 
 Role	Email Address	Password	Permissions
+
 Guest
 	guest@hotel.com	123456	Search rooms, book & pay, cancel reservations
+	
 Receptionist
 	reception@hotel.com	123456	Manage bookings and guest reservations
+	
 Manager
 	manager@hotel.com	123456	View revenue/occupancy reports, add/update rooms
 
@@ -61,6 +64,9 @@ Manager
 👤 Author
 
 • Name: Yousef S. R. Siam
+
 • Student ID: 120221683
+
 • Supervisor: Dr. Abdelkareem Alashqar
+
 • Date: December 2026
